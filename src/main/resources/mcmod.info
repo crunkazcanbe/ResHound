@@ -1,0 +1,11 @@
+[{
+  "modid": "reshound",
+  "name": "ResHound",
+  "description": "Adds a Resolution button to Video Settings that cycles through every resolution your monitor supports (auto-detected via GLFW) and applies it live by resizing the game window. Works in windowed mode — no fullscreen needed. Built for Minecraft 1.12.2 on the Cleanroom loader (LWJGL3).",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/crunkazcanbe/ResHound",
+  "authorList": ["crunkazcanbe", "DogPound"],
+  "credits": "Made for the DogPound modpack.",
+  "logoFile": ""
+}]
